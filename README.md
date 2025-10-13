@@ -1,2 +1,5 @@
-# live-detection-system
-live stream video detection system
+# VioLens
+
+RWF-2000
+
+Jetson orin nano
