@@ -1,4 +1,4 @@
-# safetyLens
+# SafetyLens
 
 Jetson orin nano
 
