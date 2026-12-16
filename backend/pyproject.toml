@@ -2,7 +2,7 @@
 name = "backend"
 version = "0.1.0"
 description = ""
-authors = ["hjey <hyejeong.noh@gmail.com>"]
+authors = []
 
 [tool.poetry.dependencies]
 python = ">=3.12,<3.14"

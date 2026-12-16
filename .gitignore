@@ -1,0 +1,23 @@
+# 비밀값
+.env
+.env.*
+!.env.example
+
+# 파이썬 / 노드
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.next/
+
+# OS
+.DS_Store
+
+# 큰 파일 / 사적인 데이터
+*.onnx
+*.engine
+*.db
+*.log
+*.mp4
+*.mov
+clips/
