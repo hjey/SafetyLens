@@ -1,0 +1,66 @@
+services:
+  frontend:
+    build:
+      context: .
+      dockerfile: ./docker/frontend.dockerfile
+    container_name: safetylens-frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - NEXT_PUBLIC_API_URL=http://localhost:${WEB_PORT:-8000}
+    depends_on:
+      - backend
+    networks:
+      - app-network
+
+  backend:
+    build:
+      context: .
+      dockerfile: ./docker/backend.dockerfile
+    container_name: safetylens-backend
+    ports:
+      - "${WEB_PORT:-8000}:8000"
+    env_file:
+      - .env
+    networks:
+      - app-network
+    environment:
+      - MQTT_HOST=mosquitto
+    depends_on:
+      - postgres
+      - mosquitto
+
+  postgres:
+    image: postgres:13
+    container_name: safetylens-postgres
+    environment:
+      - POSTGRES_USER=${POSTGRES_USER}
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD}
+      - POSTGRES_DB=${POSTGRES_DB}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    env_file:
+      - .env
+    networks:
+      - app-network
+
+  mosquitto:
+    image: eclipse-mosquitto
+    container_name: safetylens-mosquitto
+    ports:
+      - "1883:1883"
+    volumes:
+      - ./mosquitto/mosquitto.conf:/mosquitto/config/mosquitto.conf
+      - mosquitto_data:/mosquitto/data
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    driver: bridge
+
+volumes:
+  postgres_data:
+  mosquitto_data:
