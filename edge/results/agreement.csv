@@ -1,0 +1,4 @@
+backend,ref,clips,top1_match,top1_match_rate,mean_abs_logit_diff,max_abs_logit_diff,mean_abs_p_fire_diff,max_abs_p_fire_diff
+onnx_fp16,onnx,80,80,1.000,0.0039,0.0282,0.0001,0.0017
+trt,onnx,80,80,1.000,0.0049,0.0456,0.0004,0.0057
+trt_int8,onnx,80,4,0.050,4.0392,18.1043,0.0405,0.5117

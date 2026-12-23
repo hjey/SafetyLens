@@ -1,0 +1,285 @@
+idx,op,name,out_shape,note
+0,Conv,/conv1/conv_1/conv3d/Conv,"(1,8,8,86,86)",공간(1xkxk) 1x3x3 3->8 g=1 파라미터 224
+1,Sigmoid,/conv1/conv_1/act/Sigmoid,"(1,8,8,86,86)",
+2,Mul,/conv1/conv_1/act/Mul,"(1,8,8,86,86)",
+3,Conv,/blocks/b0_l0/expand/conv_1/conv3d/Conv,"(1,24,8,86,86)",점별(1x1x1) 1x1x1 8->24 g=1 파라미터 216
+4,Sigmoid,/blocks/b0_l0/expand/conv_1/act/Sigmoid,"(1,24,8,86,86)",
+5,Mul,/blocks/b0_l0/expand/conv_1/act/Mul,"(1,24,8,86,86)",
+6,Conv,/blocks/b0_l0/deep/conv_1/conv3d/Conv,"(1,24,8,43,43)",깊이별 공간(1xkxk) 1x5x5 24->24 g=24 파라미터 624
+7,Sigmoid,/blocks/b0_l0/deep/conv_1/act/Sigmoid,"(1,24,8,43,43)",
+8,Mul,/blocks/b0_l0/deep/conv_1/act/Mul,"(1,24,8,43,43)",
+9,GlobalAveragePool,/blocks/b0_l0/se/GlobalAveragePool,"(1,24,1,1,1)",
+10,Conv,/blocks/b0_l0/se/fc1/conv_1/conv3d/Conv,"(1,8,1,1,1)",점별(1x1x1) 1x1x1 24->8 g=1 파라미터 200
+11,Sigmoid,/blocks/b0_l0/se/activation_1/Sigmoid,"(1,8,1,1,1)",
+12,Mul,/blocks/b0_l0/se/activation_1/Mul,"(1,8,1,1,1)",
+13,Conv,/blocks/b0_l0/se/fc2/conv_1/conv3d/Conv,"(1,24,1,1,1)",점별(1x1x1) 1x1x1 8->24 g=1 파라미터 216
+14,Sigmoid,/blocks/b0_l0/se/activation_2/Sigmoid,"(1,24,1,1,1)",
+15,Mul,/blocks/b0_l0/se/Mul,"(1,24,8,43,43)",
+16,Conv,/blocks/b0_l0/project/conv_1/conv3d/Conv,"(1,8,8,43,43)",점별(1x1x1) 1x1x1 24->8 g=1 파라미터 200
+17,Mul,/blocks/b0_l0/Mul,"(1,8,8,43,43)",
+18,Pad,/blocks/b0_l0/res/res.0/Pad,"(1,8,8,87,87)",패딩(합치기 대상)
+19,AveragePool,/blocks/b0_l0/res/res.0/avgf/AveragePool,"(1,8,8,43,43)",
+20,Gather,/blocks/b0_l0/res/res.0/Gather_1,"(1,8,8,43)",
+21,Mul,/blocks/b0_l0/res/res.0/Mul,"(1,8,8,43)",
+22,Div,/blocks/b0_l0/res/res.0/Div,"(1,8,8,43)",
+23,Reshape,/blocks/b0_l0/res/res.0/Reshape_2,"(1,8,8,43,1)",
+24,ScatterND,/blocks/b0_l0/res/res.0/ScatterND,"(1,8,8,43,43)",
+25,Gather,/blocks/b0_l0/res/res.0/Gather_3,"(1,8,8,43)",
+26,Mul,/blocks/b0_l0/res/res.0/Mul_6,"(1,8,8,43)",
+27,Div,/blocks/b0_l0/res/res.0/Div_1,"(1,8,8,43)",
+28,Reshape,/blocks/b0_l0/res/res.0/Reshape_3,"(1,8,8,1,43)",
+29,ScatterND,/blocks/b0_l0/res/res.0/ScatterND_1,"(1,8,8,43,43)",
+30,Conv,locks/b0_l0/res/res.1/conv_1/conv3d/Conv,"(1,8,8,43,43)",점별(1x1x1) 1x1x1 8->8 g=1 파라미터 72
+31,Add,/blocks/b0_l0/Add,"(1,8,8,43,43)",
+32,Pad,/blocks/b1_l0/res/res.0/Pad,"(1,8,8,43,43)",패딩(합치기 대상)
+33,Conv,/blocks/b1_l0/expand/conv_1/conv3d/Conv,"(1,80,8,43,43)",점별(1x1x1) 1x1x1 8->80 g=1 파라미터 720
+34,Sigmoid,/blocks/b1_l0/expand/conv_1/act/Sigmoid,"(1,80,8,43,43)",
+35,Mul,/blocks/b1_l0/expand/conv_1/act/Mul,"(1,80,8,43,43)",
+36,Conv,/blocks/b1_l0/deep/conv_1/conv3d/Conv,"(1,80,8,22,22)","깊이별 일반 3x3x3 80->80 g=80 파라미터 2,240"
+37,Sigmoid,/blocks/b1_l0/deep/conv_1/act/Sigmoid,"(1,80,8,22,22)",
+38,Mul,/blocks/b1_l0/deep/conv_1/act/Mul,"(1,80,8,22,22)",
+39,GlobalAveragePool,/blocks/b1_l0/se/GlobalAveragePool,"(1,80,1,1,1)",
+40,Conv,/blocks/b1_l0/se/fc1/conv_1/conv3d/Conv,"(1,24,1,1,1)","점별(1x1x1) 1x1x1 80->24 g=1 파라미터 1,944"
+41,Sigmoid,/blocks/b1_l0/se/activation_1/Sigmoid,"(1,24,1,1,1)",
+42,Mul,/blocks/b1_l0/se/activation_1/Mul,"(1,24,1,1,1)",
+43,Conv,/blocks/b1_l0/se/fc2/conv_1/conv3d/Conv,"(1,80,1,1,1)","점별(1x1x1) 1x1x1 24->80 g=1 파라미터 2,000"
+44,Sigmoid,/blocks/b1_l0/se/activation_2/Sigmoid,"(1,80,1,1,1)",
+45,Mul,/blocks/b1_l0/se/Mul,"(1,80,8,22,22)",
+46,Conv,/blocks/b1_l0/project/conv_1/conv3d/Conv,"(1,32,8,22,22)","점별(1x1x1) 1x1x1 80->32 g=1 파라미터 2,592"
+47,Mul,/blocks/b1_l0/Mul,"(1,32,8,22,22)",
+48,AveragePool,/blocks/b1_l0/res/res.0/AveragePool,"(1,8,8,22,22)",
+49,Conv,locks/b1_l0/res/res.1/conv_1/conv3d/Conv,"(1,32,8,22,22)",점별(1x1x1) 1x1x1 8->32 g=1 파라미터 288
+50,Add,/blocks/b1_l0/Add,"(1,32,8,22,22)",
+51,Conv,/blocks/b1_l1/expand/conv_1/conv3d/Conv,"(1,80,8,22,22)","점별(1x1x1) 1x1x1 32->80 g=1 파라미터 2,640"
+52,Sigmoid,/blocks/b1_l1/expand/conv_1/act/Sigmoid,"(1,80,8,22,22)",
+53,Mul,/blocks/b1_l1/expand/conv_1/act/Mul,"(1,80,8,22,22)",
+54,Conv,/blocks/b1_l1/deep/conv_1/conv3d/Conv,"(1,80,8,22,22)","깊이별 일반 3x3x3 80->80 g=80 파라미터 2,240"
+55,Sigmoid,/blocks/b1_l1/deep/conv_1/act/Sigmoid,"(1,80,8,22,22)",
+56,Mul,/blocks/b1_l1/deep/conv_1/act/Mul,"(1,80,8,22,22)",
+57,GlobalAveragePool,/blocks/b1_l1/se/GlobalAveragePool,"(1,80,1,1,1)",
+58,Conv,/blocks/b1_l1/se/fc1/conv_1/conv3d/Conv,"(1,24,1,1,1)","점별(1x1x1) 1x1x1 80->24 g=1 파라미터 1,944"
+59,Sigmoid,/blocks/b1_l1/se/activation_1/Sigmoid,"(1,24,1,1,1)",
+60,Mul,/blocks/b1_l1/se/activation_1/Mul,"(1,24,1,1,1)",
+61,Conv,/blocks/b1_l1/se/fc2/conv_1/conv3d/Conv,"(1,80,1,1,1)","점별(1x1x1) 1x1x1 24->80 g=1 파라미터 2,000"
+62,Sigmoid,/blocks/b1_l1/se/activation_2/Sigmoid,"(1,80,1,1,1)",
+63,Mul,/blocks/b1_l1/se/Mul,"(1,80,8,22,22)",
+64,Conv,/blocks/b1_l1/project/conv_1/conv3d/Conv,"(1,32,8,22,22)","점별(1x1x1) 1x1x1 80->32 g=1 파라미터 2,592"
+65,Mul,/blocks/b1_l1/Mul,"(1,32,8,22,22)",
+66,Add,/blocks/b1_l1/Add,"(1,32,8,22,22)",
+67,Conv,/blocks/b1_l2/expand/conv_1/conv3d/Conv,"(1,80,8,22,22)","점별(1x1x1) 1x1x1 32->80 g=1 파라미터 2,640"
+68,Sigmoid,/blocks/b1_l2/expand/conv_1/act/Sigmoid,"(1,80,8,22,22)",
+69,Mul,/blocks/b1_l2/expand/conv_1/act/Mul,"(1,80,8,22,22)",
+70,Conv,/blocks/b1_l2/deep/conv_1/conv3d/Conv,"(1,80,8,22,22)","깊이별 일반 3x3x3 80->80 g=80 파라미터 2,240"
+71,Sigmoid,/blocks/b1_l2/deep/conv_1/act/Sigmoid,"(1,80,8,22,22)",
+72,Mul,/blocks/b1_l2/deep/conv_1/act/Mul,"(1,80,8,22,22)",
+73,GlobalAveragePool,/blocks/b1_l2/se/GlobalAveragePool,"(1,80,1,1,1)",
+74,Conv,/blocks/b1_l2/se/fc1/conv_1/conv3d/Conv,"(1,24,1,1,1)","점별(1x1x1) 1x1x1 80->24 g=1 파라미터 1,944"
+75,Sigmoid,/blocks/b1_l2/se/activation_1/Sigmoid,"(1,24,1,1,1)",
+76,Mul,/blocks/b1_l2/se/activation_1/Mul,"(1,24,1,1,1)",
+77,Conv,/blocks/b1_l2/se/fc2/conv_1/conv3d/Conv,"(1,80,1,1,1)","점별(1x1x1) 1x1x1 24->80 g=1 파라미터 2,000"
+78,Sigmoid,/blocks/b1_l2/se/activation_2/Sigmoid,"(1,80,1,1,1)",
+79,Mul,/blocks/b1_l2/se/Mul,"(1,80,8,22,22)",
+80,Conv,/blocks/b1_l2/project/conv_1/conv3d/Conv,"(1,32,8,22,22)","점별(1x1x1) 1x1x1 80->32 g=1 파라미터 2,592"
+81,Mul,/blocks/b1_l2/Mul,"(1,32,8,22,22)",
+82,Add,/blocks/b1_l2/Add,"(1,32,8,22,22)",
+83,Conv,/blocks/b2_l0/expand/conv_1/conv3d/Conv,"(1,184,8,22,22)","점별(1x1x1) 1x1x1 32->184 g=1 파라미터 6,072"
+84,Sigmoid,/blocks/b2_l0/expand/conv_1/act/Sigmoid,"(1,184,8,22,22)",
+85,Mul,/blocks/b2_l0/expand/conv_1/act/Mul,"(1,184,8,22,22)",
+86,Conv,/blocks/b2_l0/deep/conv_1/conv3d/Conv,"(1,184,8,11,11)","깊이별 일반 5x3x3 184->184 g=184 파라미터 8,464"
+87,Sigmoid,/blocks/b2_l0/deep/conv_1/act/Sigmoid,"(1,184,8,11,11)",
+88,Mul,/blocks/b2_l0/deep/conv_1/act/Mul,"(1,184,8,11,11)",
+89,GlobalAveragePool,/blocks/b2_l0/se/GlobalAveragePool,"(1,184,1,1,1)",
+90,Conv,/blocks/b2_l0/se/fc1/conv_1/conv3d/Conv,"(1,48,1,1,1)","점별(1x1x1) 1x1x1 184->48 g=1 파라미터 8,880"
+91,Sigmoid,/blocks/b2_l0/se/activation_1/Sigmoid,"(1,48,1,1,1)",
+92,Mul,/blocks/b2_l0/se/activation_1/Mul,"(1,48,1,1,1)",
+93,Conv,/blocks/b2_l0/se/fc2/conv_1/conv3d/Conv,"(1,184,1,1,1)","점별(1x1x1) 1x1x1 48->184 g=1 파라미터 9,016"
+94,Sigmoid,/blocks/b2_l0/se/activation_2/Sigmoid,"(1,184,1,1,1)",
+95,Mul,/blocks/b2_l0/se/Mul,"(1,184,8,11,11)",
+96,Conv,/blocks/b2_l0/project/conv_1/conv3d/Conv,"(1,56,8,11,11)","점별(1x1x1) 1x1x1 184->56 g=1 파라미터 10,360"
+97,Mul,/blocks/b2_l0/Mul,"(1,56,8,11,11)",
+98,Pad,/blocks/b2_l0/res/res.0/Pad,"(1,32,8,23,23)",패딩(합치기 대상)
+99,AveragePool,/blocks/b2_l0/res/res.0/avgf/AveragePool,"(1,32,8,11,11)",
+100,Gather,/blocks/b2_l0/res/res.0/Gather_1,"(1,32,8,11)",
+101,Mul,/blocks/b2_l0/res/res.0/Mul,"(1,32,8,11)",
+102,Div,/blocks/b2_l0/res/res.0/Div,"(1,32,8,11)",
+103,Reshape,/blocks/b2_l0/res/res.0/Reshape_2,"(1,32,8,11,1)",
+104,ScatterND,/blocks/b2_l0/res/res.0/ScatterND,"(1,32,8,11,11)",
+105,Gather,/blocks/b2_l0/res/res.0/Gather_3,"(1,32,8,11)",
+106,Mul,/blocks/b2_l0/res/res.0/Mul_6,"(1,32,8,11)",
+107,Div,/blocks/b2_l0/res/res.0/Div_1,"(1,32,8,11)",
+108,Reshape,/blocks/b2_l0/res/res.0/Reshape_3,"(1,32,8,1,11)",
+109,ScatterND,/blocks/b2_l0/res/res.0/ScatterND_1,"(1,32,8,11,11)",
+110,Conv,locks/b2_l0/res/res.1/conv_1/conv3d/Conv,"(1,56,8,11,11)","점별(1x1x1) 1x1x1 32->56 g=1 파라미터 1,848"
+111,Add,/blocks/b2_l0/Add,"(1,56,8,11,11)",
+112,Conv,/blocks/b2_l1/expand/conv_1/conv3d/Conv,"(1,112,8,11,11)","점별(1x1x1) 1x1x1 56->112 g=1 파라미터 6,384"
+113,Sigmoid,/blocks/b2_l1/expand/conv_1/act/Sigmoid,"(1,112,8,11,11)",
+114,Mul,/blocks/b2_l1/expand/conv_1/act/Mul,"(1,112,8,11,11)",
+115,Conv,/blocks/b2_l1/deep/conv_1/conv3d/Conv,"(1,112,8,11,11)","깊이별 일반 3x3x3 112->112 g=112 파라미터 3,136"
+116,Sigmoid,/blocks/b2_l1/deep/conv_1/act/Sigmoid,"(1,112,8,11,11)",
+117,Mul,/blocks/b2_l1/deep/conv_1/act/Mul,"(1,112,8,11,11)",
+118,GlobalAveragePool,/blocks/b2_l1/se/GlobalAveragePool,"(1,112,1,1,1)",
+119,Conv,/blocks/b2_l1/se/fc1/conv_1/conv3d/Conv,"(1,32,1,1,1)","점별(1x1x1) 1x1x1 112->32 g=1 파라미터 3,616"
+120,Sigmoid,/blocks/b2_l1/se/activation_1/Sigmoid,"(1,32,1,1,1)",
+121,Mul,/blocks/b2_l1/se/activation_1/Mul,"(1,32,1,1,1)",
+122,Conv,/blocks/b2_l1/se/fc2/conv_1/conv3d/Conv,"(1,112,1,1,1)","점별(1x1x1) 1x1x1 32->112 g=1 파라미터 3,696"
+123,Sigmoid,/blocks/b2_l1/se/activation_2/Sigmoid,"(1,112,1,1,1)",
+124,Mul,/blocks/b2_l1/se/Mul,"(1,112,8,11,11)",
+125,Conv,/blocks/b2_l1/project/conv_1/conv3d/Conv,"(1,56,8,11,11)","점별(1x1x1) 1x1x1 112->56 g=1 파라미터 6,328"
+126,Mul,/blocks/b2_l1/Mul,"(1,56,8,11,11)",
+127,Add,/blocks/b2_l1/Add,"(1,56,8,11,11)",
+128,Conv,/blocks/b2_l2/expand/conv_1/conv3d/Conv,"(1,184,8,11,11)","점별(1x1x1) 1x1x1 56->184 g=1 파라미터 10,488"
+129,Sigmoid,/blocks/b2_l2/expand/conv_1/act/Sigmoid,"(1,184,8,11,11)",
+130,Mul,/blocks/b2_l2/expand/conv_1/act/Mul,"(1,184,8,11,11)",
+131,Conv,/blocks/b2_l2/deep/conv_1/conv3d/Conv,"(1,184,8,11,11)","깊이별 일반 3x3x3 184->184 g=184 파라미터 5,152"
+132,Sigmoid,/blocks/b2_l2/deep/conv_1/act/Sigmoid,"(1,184,8,11,11)",
+133,Mul,/blocks/b2_l2/deep/conv_1/act/Mul,"(1,184,8,11,11)",
+134,GlobalAveragePool,/blocks/b2_l2/se/GlobalAveragePool,"(1,184,1,1,1)",
+135,Conv,/blocks/b2_l2/se/fc1/conv_1/conv3d/Conv,"(1,48,1,1,1)","점별(1x1x1) 1x1x1 184->48 g=1 파라미터 8,880"
+136,Sigmoid,/blocks/b2_l2/se/activation_1/Sigmoid,"(1,48,1,1,1)",
+137,Mul,/blocks/b2_l2/se/activation_1/Mul,"(1,48,1,1,1)",
+138,Conv,/blocks/b2_l2/se/fc2/conv_1/conv3d/Conv,"(1,184,1,1,1)","점별(1x1x1) 1x1x1 48->184 g=1 파라미터 9,016"
+139,Sigmoid,/blocks/b2_l2/se/activation_2/Sigmoid,"(1,184,1,1,1)",
+140,Mul,/blocks/b2_l2/se/Mul,"(1,184,8,11,11)",
+141,Conv,/blocks/b2_l2/project/conv_1/conv3d/Conv,"(1,56,8,11,11)","점별(1x1x1) 1x1x1 184->56 g=1 파라미터 10,360"
+142,Mul,/blocks/b2_l2/Mul,"(1,56,8,11,11)",
+143,Add,/blocks/b2_l2/Add,"(1,56,8,11,11)",
+144,Conv,/blocks/b3_l0/expand/conv_1/conv3d/Conv,"(1,184,8,11,11)","점별(1x1x1) 1x1x1 56->184 g=1 파라미터 10,488"
+145,Sigmoid,/blocks/b3_l0/expand/conv_1/act/Sigmoid,"(1,184,8,11,11)",
+146,Mul,/blocks/b3_l0/expand/conv_1/act/Mul,"(1,184,8,11,11)",
+147,Conv,/blocks/b3_l0/deep/conv_1/conv3d/Conv,"(1,184,8,11,11)","깊이별 일반 5x3x3 184->184 g=184 파라미터 8,464"
+148,Sigmoid,/blocks/b3_l0/deep/conv_1/act/Sigmoid,"(1,184,8,11,11)",
+149,Mul,/blocks/b3_l0/deep/conv_1/act/Mul,"(1,184,8,11,11)",
+150,GlobalAveragePool,/blocks/b3_l0/se/GlobalAveragePool,"(1,184,1,1,1)",
+151,Conv,/blocks/b3_l0/se/fc1/conv_1/conv3d/Conv,"(1,48,1,1,1)","점별(1x1x1) 1x1x1 184->48 g=1 파라미터 8,880"
+152,Sigmoid,/blocks/b3_l0/se/activation_1/Sigmoid,"(1,48,1,1,1)",
+153,Mul,/blocks/b3_l0/se/activation_1/Mul,"(1,48,1,1,1)",
+154,Conv,/blocks/b3_l0/se/fc2/conv_1/conv3d/Conv,"(1,184,1,1,1)","점별(1x1x1) 1x1x1 48->184 g=1 파라미터 9,016"
+155,Sigmoid,/blocks/b3_l0/se/activation_2/Sigmoid,"(1,184,1,1,1)",
+156,Mul,/blocks/b3_l0/se/Mul,"(1,184,8,11,11)",
+157,Conv,/blocks/b3_l0/project/conv_1/conv3d/Conv,"(1,56,8,11,11)","점별(1x1x1) 1x1x1 184->56 g=1 파라미터 10,360"
+158,Mul,/blocks/b3_l0/Mul,"(1,56,8,11,11)",
+159,Add,/blocks/b3_l0/Add,"(1,56,8,11,11)",
+160,Conv,/blocks/b3_l1/expand/conv_1/conv3d/Conv,"(1,184,8,11,11)","점별(1x1x1) 1x1x1 56->184 g=1 파라미터 10,488"
+161,Sigmoid,/blocks/b3_l1/expand/conv_1/act/Sigmoid,"(1,184,8,11,11)",
+162,Mul,/blocks/b3_l1/expand/conv_1/act/Mul,"(1,184,8,11,11)",
+163,Conv,/blocks/b3_l1/deep/conv_1/conv3d/Conv,"(1,184,8,11,11)","깊이별 일반 3x3x3 184->184 g=184 파라미터 5,152"
+164,Sigmoid,/blocks/b3_l1/deep/conv_1/act/Sigmoid,"(1,184,8,11,11)",
+165,Mul,/blocks/b3_l1/deep/conv_1/act/Mul,"(1,184,8,11,11)",
+166,GlobalAveragePool,/blocks/b3_l1/se/GlobalAveragePool,"(1,184,1,1,1)",
+167,Conv,/blocks/b3_l1/se/fc1/conv_1/conv3d/Conv,"(1,48,1,1,1)","점별(1x1x1) 1x1x1 184->48 g=1 파라미터 8,880"
+168,Sigmoid,/blocks/b3_l1/se/activation_1/Sigmoid,"(1,48,1,1,1)",
+169,Mul,/blocks/b3_l1/se/activation_1/Mul,"(1,48,1,1,1)",
+170,Conv,/blocks/b3_l1/se/fc2/conv_1/conv3d/Conv,"(1,184,1,1,1)","점별(1x1x1) 1x1x1 48->184 g=1 파라미터 9,016"
+171,Sigmoid,/blocks/b3_l1/se/activation_2/Sigmoid,"(1,184,1,1,1)",
+172,Mul,/blocks/b3_l1/se/Mul,"(1,184,8,11,11)",
+173,Conv,/blocks/b3_l1/project/conv_1/conv3d/Conv,"(1,56,8,11,11)","점별(1x1x1) 1x1x1 184->56 g=1 파라미터 10,360"
+174,Mul,/blocks/b3_l1/Mul,"(1,56,8,11,11)",
+175,Add,/blocks/b3_l1/Add,"(1,56,8,11,11)",
+176,Conv,/blocks/b3_l2/expand/conv_1/conv3d/Conv,"(1,184,8,11,11)","점별(1x1x1) 1x1x1 56->184 g=1 파라미터 10,488"
+177,Sigmoid,/blocks/b3_l2/expand/conv_1/act/Sigmoid,"(1,184,8,11,11)",
+178,Mul,/blocks/b3_l2/expand/conv_1/act/Mul,"(1,184,8,11,11)",
+179,Conv,/blocks/b3_l2/deep/conv_1/conv3d/Conv,"(1,184,8,11,11)","깊이별 일반 3x3x3 184->184 g=184 파라미터 5,152"
+180,Sigmoid,/blocks/b3_l2/deep/conv_1/act/Sigmoid,"(1,184,8,11,11)",
+181,Mul,/blocks/b3_l2/deep/conv_1/act/Mul,"(1,184,8,11,11)",
+182,GlobalAveragePool,/blocks/b3_l2/se/GlobalAveragePool,"(1,184,1,1,1)",
+183,Conv,/blocks/b3_l2/se/fc1/conv_1/conv3d/Conv,"(1,48,1,1,1)","점별(1x1x1) 1x1x1 184->48 g=1 파라미터 8,880"
+184,Sigmoid,/blocks/b3_l2/se/activation_1/Sigmoid,"(1,48,1,1,1)",
+185,Mul,/blocks/b3_l2/se/activation_1/Mul,"(1,48,1,1,1)",
+186,Conv,/blocks/b3_l2/se/fc2/conv_1/conv3d/Conv,"(1,184,1,1,1)","점별(1x1x1) 1x1x1 48->184 g=1 파라미터 9,016"
+187,Sigmoid,/blocks/b3_l2/se/activation_2/Sigmoid,"(1,184,1,1,1)",
+188,Mul,/blocks/b3_l2/se/Mul,"(1,184,8,11,11)",
+189,Conv,/blocks/b3_l2/project/conv_1/conv3d/Conv,"(1,56,8,11,11)","점별(1x1x1) 1x1x1 184->56 g=1 파라미터 10,360"
+190,Mul,/blocks/b3_l2/Mul,"(1,56,8,11,11)",
+191,Add,/blocks/b3_l2/Add,"(1,56,8,11,11)",
+192,Conv,/blocks/b3_l3/expand/conv_1/conv3d/Conv,"(1,184,8,11,11)","점별(1x1x1) 1x1x1 56->184 g=1 파라미터 10,488"
+193,Sigmoid,/blocks/b3_l3/expand/conv_1/act/Sigmoid,"(1,184,8,11,11)",
+194,Mul,/blocks/b3_l3/expand/conv_1/act/Mul,"(1,184,8,11,11)",
+195,Conv,/blocks/b3_l3/deep/conv_1/conv3d/Conv,"(1,184,8,11,11)","깊이별 일반 3x3x3 184->184 g=184 파라미터 5,152"
+196,Sigmoid,/blocks/b3_l3/deep/conv_1/act/Sigmoid,"(1,184,8,11,11)",
+197,Mul,/blocks/b3_l3/deep/conv_1/act/Mul,"(1,184,8,11,11)",
+198,GlobalAveragePool,/blocks/b3_l3/se/GlobalAveragePool,"(1,184,1,1,1)",
+199,Conv,/blocks/b3_l3/se/fc1/conv_1/conv3d/Conv,"(1,48,1,1,1)","점별(1x1x1) 1x1x1 184->48 g=1 파라미터 8,880"
+200,Sigmoid,/blocks/b3_l3/se/activation_1/Sigmoid,"(1,48,1,1,1)",
+201,Mul,/blocks/b3_l3/se/activation_1/Mul,"(1,48,1,1,1)",
+202,Conv,/blocks/b3_l3/se/fc2/conv_1/conv3d/Conv,"(1,184,1,1,1)","점별(1x1x1) 1x1x1 48->184 g=1 파라미터 9,016"
+203,Sigmoid,/blocks/b3_l3/se/activation_2/Sigmoid,"(1,184,1,1,1)",
+204,Mul,/blocks/b3_l3/se/Mul,"(1,184,8,11,11)",
+205,Conv,/blocks/b3_l3/project/conv_1/conv3d/Conv,"(1,56,8,11,11)","점별(1x1x1) 1x1x1 184->56 g=1 파라미터 10,360"
+206,Mul,/blocks/b3_l3/Mul,"(1,56,8,11,11)",
+207,Add,/blocks/b3_l3/Add,"(1,56,8,11,11)",
+208,Pad,/blocks/b4_l0/res/res.0/Pad,"(1,56,8,11,11)",패딩(합치기 대상)
+209,Conv,/blocks/b4_l0/expand/conv_1/conv3d/Conv,"(1,384,8,11,11)","점별(1x1x1) 1x1x1 56->384 g=1 파라미터 21,888"
+210,Sigmoid,/blocks/b4_l0/expand/conv_1/act/Sigmoid,"(1,384,8,11,11)",
+211,Mul,/blocks/b4_l0/expand/conv_1/act/Mul,"(1,384,8,11,11)",
+212,Conv,/blocks/b4_l0/deep/conv_1/conv3d/Conv,"(1,384,8,6,6)","깊이별 일반 5x3x3 384->384 g=384 파라미터 17,664"
+213,Sigmoid,/blocks/b4_l0/deep/conv_1/act/Sigmoid,"(1,384,8,6,6)",
+214,Mul,/blocks/b4_l0/deep/conv_1/act/Mul,"(1,384,8,6,6)",
+215,GlobalAveragePool,/blocks/b4_l0/se/GlobalAveragePool,"(1,384,1,1,1)",
+216,Conv,/blocks/b4_l0/se/fc1/conv_1/conv3d/Conv,"(1,96,1,1,1)","점별(1x1x1) 1x1x1 384->96 g=1 파라미터 36,960"
+217,Sigmoid,/blocks/b4_l0/se/activation_1/Sigmoid,"(1,96,1,1,1)",
+218,Mul,/blocks/b4_l0/se/activation_1/Mul,"(1,96,1,1,1)",
+219,Conv,/blocks/b4_l0/se/fc2/conv_1/conv3d/Conv,"(1,384,1,1,1)","점별(1x1x1) 1x1x1 96->384 g=1 파라미터 37,248"
+220,Sigmoid,/blocks/b4_l0/se/activation_2/Sigmoid,"(1,384,1,1,1)",
+221,Mul,/blocks/b4_l0/se/Mul,"(1,384,8,6,6)",
+222,Conv,/blocks/b4_l0/project/conv_1/conv3d/Conv,"(1,104,8,6,6)","점별(1x1x1) 1x1x1 384->104 g=1 파라미터 40,040"
+223,Mul,/blocks/b4_l0/Mul,"(1,104,8,6,6)",
+224,AveragePool,/blocks/b4_l0/res/res.0/AveragePool,"(1,56,8,6,6)",
+225,Conv,locks/b4_l0/res/res.1/conv_1/conv3d/Conv,"(1,104,8,6,6)","점별(1x1x1) 1x1x1 56->104 g=1 파라미터 5,928"
+226,Add,/blocks/b4_l0/Add,"(1,104,8,6,6)",
+227,Conv,/blocks/b4_l1/expand/conv_1/conv3d/Conv,"(1,280,8,6,6)","점별(1x1x1) 1x1x1 104->280 g=1 파라미터 29,400"
+228,Sigmoid,/blocks/b4_l1/expand/conv_1/act/Sigmoid,"(1,280,8,6,6)",
+229,Mul,/blocks/b4_l1/expand/conv_1/act/Mul,"(1,280,8,6,6)",
+230,Conv,/blocks/b4_l1/deep/conv_1/conv3d/Conv,"(1,280,8,6,6)","깊이별 공간(1xkxk) 1x5x5 280->280 g=280 파라미터 7,280"
+231,Sigmoid,/blocks/b4_l1/deep/conv_1/act/Sigmoid,"(1,280,8,6,6)",
+232,Mul,/blocks/b4_l1/deep/conv_1/act/Mul,"(1,280,8,6,6)",
+233,GlobalAveragePool,/blocks/b4_l1/se/GlobalAveragePool,"(1,280,1,1,1)",
+234,Conv,/blocks/b4_l1/se/fc1/conv_1/conv3d/Conv,"(1,72,1,1,1)","점별(1x1x1) 1x1x1 280->72 g=1 파라미터 20,232"
+235,Sigmoid,/blocks/b4_l1/se/activation_1/Sigmoid,"(1,72,1,1,1)",
+236,Mul,/blocks/b4_l1/se/activation_1/Mul,"(1,72,1,1,1)",
+237,Conv,/blocks/b4_l1/se/fc2/conv_1/conv3d/Conv,"(1,280,1,1,1)","점별(1x1x1) 1x1x1 72->280 g=1 파라미터 20,440"
+238,Sigmoid,/blocks/b4_l1/se/activation_2/Sigmoid,"(1,280,1,1,1)",
+239,Mul,/blocks/b4_l1/se/Mul,"(1,280,8,6,6)",
+240,Conv,/blocks/b4_l1/project/conv_1/conv3d/Conv,"(1,104,8,6,6)","점별(1x1x1) 1x1x1 280->104 g=1 파라미터 29,224"
+241,Mul,/blocks/b4_l1/Mul,"(1,104,8,6,6)",
+242,Add,/blocks/b4_l1/Add,"(1,104,8,6,6)",
+243,Conv,/blocks/b4_l2/expand/conv_1/conv3d/Conv,"(1,280,8,6,6)","점별(1x1x1) 1x1x1 104->280 g=1 파라미터 29,400"
+244,Sigmoid,/blocks/b4_l2/expand/conv_1/act/Sigmoid,"(1,280,8,6,6)",
+245,Mul,/blocks/b4_l2/expand/conv_1/act/Mul,"(1,280,8,6,6)",
+246,Conv,/blocks/b4_l2/deep/conv_1/conv3d/Conv,"(1,280,8,6,6)","깊이별 공간(1xkxk) 1x5x5 280->280 g=280 파라미터 7,280"
+247,Sigmoid,/blocks/b4_l2/deep/conv_1/act/Sigmoid,"(1,280,8,6,6)",
+248,Mul,/blocks/b4_l2/deep/conv_1/act/Mul,"(1,280,8,6,6)",
+249,GlobalAveragePool,/blocks/b4_l2/se/GlobalAveragePool,"(1,280,1,1,1)",
+250,Conv,/blocks/b4_l2/se/fc1/conv_1/conv3d/Conv,"(1,72,1,1,1)","점별(1x1x1) 1x1x1 280->72 g=1 파라미터 20,232"
+251,Sigmoid,/blocks/b4_l2/se/activation_1/Sigmoid,"(1,72,1,1,1)",
+252,Mul,/blocks/b4_l2/se/activation_1/Mul,"(1,72,1,1,1)",
+253,Conv,/blocks/b4_l2/se/fc2/conv_1/conv3d/Conv,"(1,280,1,1,1)","점별(1x1x1) 1x1x1 72->280 g=1 파라미터 20,440"
+254,Sigmoid,/blocks/b4_l2/se/activation_2/Sigmoid,"(1,280,1,1,1)",
+255,Mul,/blocks/b4_l2/se/Mul,"(1,280,8,6,6)",
+256,Conv,/blocks/b4_l2/project/conv_1/conv3d/Conv,"(1,104,8,6,6)","점별(1x1x1) 1x1x1 280->104 g=1 파라미터 29,224"
+257,Mul,/blocks/b4_l2/Mul,"(1,104,8,6,6)",
+258,Add,/blocks/b4_l2/Add,"(1,104,8,6,6)",
+259,Conv,/blocks/b4_l3/expand/conv_1/conv3d/Conv,"(1,344,8,6,6)","점별(1x1x1) 1x1x1 104->344 g=1 파라미터 36,120"
+260,Sigmoid,/blocks/b4_l3/expand/conv_1/act/Sigmoid,"(1,344,8,6,6)",
+261,Mul,/blocks/b4_l3/expand/conv_1/act/Mul,"(1,344,8,6,6)",
+262,Conv,/blocks/b4_l3/deep/conv_1/conv3d/Conv,"(1,344,8,6,6)","깊이별 공간(1xkxk) 1x5x5 344->344 g=344 파라미터 8,944"
+263,Sigmoid,/blocks/b4_l3/deep/conv_1/act/Sigmoid,"(1,344,8,6,6)",
+264,Mul,/blocks/b4_l3/deep/conv_1/act/Mul,"(1,344,8,6,6)",
+265,GlobalAveragePool,/blocks/b4_l3/se/GlobalAveragePool,"(1,344,1,1,1)",
+266,Conv,/blocks/b4_l3/se/fc1/conv_1/conv3d/Conv,"(1,88,1,1,1)","점별(1x1x1) 1x1x1 344->88 g=1 파라미터 30,360"
+267,Sigmoid,/blocks/b4_l3/se/activation_1/Sigmoid,"(1,88,1,1,1)",
+268,Mul,/blocks/b4_l3/se/activation_1/Mul,"(1,88,1,1,1)",
+269,Conv,/blocks/b4_l3/se/fc2/conv_1/conv3d/Conv,"(1,344,1,1,1)","점별(1x1x1) 1x1x1 88->344 g=1 파라미터 30,616"
+270,Sigmoid,/blocks/b4_l3/se/activation_2/Sigmoid,"(1,344,1,1,1)",
+271,Mul,/blocks/b4_l3/se/Mul,"(1,344,8,6,6)",
+272,Conv,/blocks/b4_l3/project/conv_1/conv3d/Conv,"(1,104,8,6,6)","점별(1x1x1) 1x1x1 344->104 g=1 파라미터 35,880"
+273,Mul,/blocks/b4_l3/Mul,"(1,104,8,6,6)",
+274,Add,/blocks/b4_l3/Add,"(1,104,8,6,6)",
+275,Conv,/conv7/conv_1/conv3d/Conv,"(1,480,8,6,6)","점별(1x1x1) 1x1x1 104->480 g=1 파라미터 50,400"
+276,Sigmoid,/conv7/conv_1/act/Sigmoid,"(1,480,8,6,6)",
+277,Mul,/conv7/conv_1/act/Mul,"(1,480,8,6,6)",
+278,GlobalAveragePool,/GlobalAveragePool,"(1,480,1,1,1)",
+279,Conv,assifier/classifier.0/conv_1/conv3d/Conv,"(1,2048,1,1,1)","점별(1x1x1) 1x1x1 480->2048 g=1 파라미터 985,088"
+280,Sigmoid,/classifier/classifier.1/Sigmoid,"(1,2048,1,1,1)",
+281,Mul,/classifier/classifier.1/Mul,"(1,2048,1,1,1)",
+282,Conv,assifier/classifier.3/conv_1/conv3d/Conv,"(1,600,1,1,1)","점별(1x1x1) 1x1x1 2048->600 g=1 파라미터 1,229,400"
+283,Flatten,/Flatten,"(1,600)",

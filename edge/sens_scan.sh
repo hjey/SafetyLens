@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# sens_scan.sh - 층 그룹을 하나씩 실수로 남겨 두고(양자화 제외) ORT 로 FP32 대비 일치를 비교한다. (12/14)
+# 사용: bash sens_scan.sh      (각 그룹마다 양자화 + 평가를 돌려서 몇 분씩 걸린다)
+# 기준선(그룹 제외 없음) = 직전 결과: top-1 9/30, 로짓 최대차 6.36, p(fire) 최대차 0.251
+set -u
+BASE="/blocks/b0_l0/res/res.1/conv_1/conv3d/Conv,/blocks/b1_l0/res/res.1/conv_1/conv3d/Conv,/blocks/b2_l0/res/res.1/conv_1/conv3d/Conv,/blocks/b4_l0/res/res.1/conv_1/conv3d/Conv,/classifier/classifier.0/conv_1/conv3d/Conv,/classifier/classifier.3/conv_1/conv3d/Conv"
+G_se="/blocks/b0_l0/se/fc1/conv_1/conv3d/Conv,/blocks/b0_l0/se/fc2/conv_1/conv3d/Conv,/blocks/b1_l0/se/fc1/conv_1/conv3d/Conv,/blocks/b1_l0/se/fc2/conv_1/conv3d/Conv,/blocks/b1_l1/se/fc1/conv_1/conv3d/Conv,/blocks/b1_l1/se/fc2/conv_1/conv3d/Conv,/blocks/b1_l2/se/fc1/conv_1/conv3d/Conv,/blocks/b1_l2/se/fc2/conv_1/conv3d/Conv,/blocks/b2_l0/se/fc1/conv_1/conv3d/Conv,/blocks/b2_l0/se/fc2/conv_1/conv3d/Conv,/blocks/b2_l1/se/fc1/conv_1/conv3d/Conv,/blocks/b2_l1/se/fc2/conv_1/conv3d/Conv,/blocks/b2_l2/se/fc1/conv_1/conv3d/Conv,/blocks/b2_l2/se/fc2/conv_1/conv3d/Conv,/blocks/b3_l0/se/fc1/conv_1/conv3d/Conv,/blocks/b3_l0/se/fc2/conv_1/conv3d/Conv,/blocks/b3_l1/se/fc1/conv_1/conv3d/Conv,/blocks/b3_l1/se/fc2/conv_1/conv3d/Conv,/blocks/b3_l2/se/fc1/conv_1/conv3d/Conv,/blocks/b3_l2/se/fc2/conv_1/conv3d/Conv,/blocks/b3_l3/se/fc1/conv_1/conv3d/Conv,/blocks/b3_l3/se/fc2/conv_1/conv3d/Conv,/blocks/b4_l0/se/fc1/conv_1/conv3d/Conv,/blocks/b4_l0/se/fc2/conv_1/conv3d/Conv,/blocks/b4_l1/se/fc1/conv_1/conv3d/Conv,/blocks/b4_l1/se/fc2/conv_1/conv3d/Conv,/blocks/b4_l2/se/fc1/conv_1/conv3d/Conv,/blocks/b4_l2/se/fc2/conv_1/conv3d/Conv,/blocks/b4_l3/se/fc1/conv_1/conv3d/Conv,/blocks/b4_l3/se/fc2/conv_1/conv3d/Conv"
+G_deep="/blocks/b0_l0/deep/conv_1/conv3d/Conv,/blocks/b1_l0/deep/conv_1/conv3d/Conv,/blocks/b1_l1/deep/conv_1/conv3d/Conv,/blocks/b1_l2/deep/conv_1/conv3d/Conv,/blocks/b2_l0/deep/conv_1/conv3d/Conv,/blocks/b2_l1/deep/conv_1/conv3d/Conv,/blocks/b2_l2/deep/conv_1/conv3d/Conv,/blocks/b3_l0/deep/conv_1/conv3d/Conv,/blocks/b3_l1/deep/conv_1/conv3d/Conv,/blocks/b3_l2/deep/conv_1/conv3d/Conv,/blocks/b3_l3/deep/conv_1/conv3d/Conv,/blocks/b4_l0/deep/conv_1/conv3d/Conv,/blocks/b4_l1/deep/conv_1/conv3d/Conv,/blocks/b4_l2/deep/conv_1/conv3d/Conv,/blocks/b4_l3/deep/conv_1/conv3d/Conv"
+G_expand="/blocks/b0_l0/expand/conv_1/conv3d/Conv,/blocks/b1_l0/expand/conv_1/conv3d/Conv,/blocks/b1_l1/expand/conv_1/conv3d/Conv,/blocks/b1_l2/expand/conv_1/conv3d/Conv,/blocks/b2_l0/expand/conv_1/conv3d/Conv,/blocks/b2_l1/expand/conv_1/conv3d/Conv,/blocks/b2_l2/expand/conv_1/conv3d/Conv,/blocks/b3_l0/expand/conv_1/conv3d/Conv,/blocks/b3_l1/expand/conv_1/conv3d/Conv,/blocks/b3_l2/expand/conv_1/conv3d/Conv,/blocks/b3_l3/expand/conv_1/conv3d/Conv,/blocks/b4_l0/expand/conv_1/conv3d/Conv,/blocks/b4_l1/expand/conv_1/conv3d/Conv,/blocks/b4_l2/expand/conv_1/conv3d/Conv,/blocks/b4_l3/expand/conv_1/conv3d/Conv"
+G_project="/blocks/b0_l0/project/conv_1/conv3d/Conv,/blocks/b1_l0/project/conv_1/conv3d/Conv,/blocks/b1_l1/project/conv_1/conv3d/Conv,/blocks/b1_l2/project/conv_1/conv3d/Conv,/blocks/b2_l0/project/conv_1/conv3d/Conv,/blocks/b2_l1/project/conv_1/conv3d/Conv,/blocks/b2_l2/project/conv_1/conv3d/Conv,/blocks/b3_l0/project/conv_1/conv3d/Conv,/blocks/b3_l1/project/conv_1/conv3d/Conv,/blocks/b3_l2/project/conv_1/conv3d/Conv,/blocks/b3_l3/project/conv_1/conv3d/Conv,/blocks/b4_l0/project/conv_1/conv3d/Conv,/blocks/b4_l1/project/conv_1/conv3d/Conv,/blocks/b4_l2/project/conv_1/conv3d/Conv,/blocks/b4_l3/project/conv_1/conv3d/Conv"
+G_ends="/conv1/conv_1/conv3d/Conv,/conv7/conv_1/conv3d/Conv"
+for g in se deep expand project ends; do
+  var="G_$g"; excl="$BASE,${!var}"
+  echo "=== 그룹 $g 를 실수로 남김 ==="
+  python3 quantize_int8.py --symmetric --float-bias --calibrate percentile --op-types Conv \
+      --exclude "$excl" --out "movinet_a0_int8_sens_$g.onnx" > "sens_$g.quant.log" 2>&1 || { echo "양자화 실패: sens_$g.quant.log"; continue; }
+  python3 eval_clips.py --clips clips --out "eval_sens_$g" --backends onnx,onnx_int8 \
+      --onnx-int8 "movinet_a0_int8_sens_$g.onnx" 2>&1 | tail -n 3
+done
+echo "=== 끝. 기준선: 9/30, 6.36, 0.251 ==="

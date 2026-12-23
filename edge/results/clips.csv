@@ -1,0 +1,321 @@
+clip,class,split,backend,top1,top1_prob,p_lighting_fire,rank_lighting_fire,top5
+fire_001.mov,fire,cal,onnx,calculating,0.209,0.000,356,calculating | stretching arm | lunge | folding clothes | unboxing
+fire_001.mov,fire,cal,onnx_fp16,calculating,0.209,0.000,355,calculating | stretching arm | lunge | folding clothes | unboxing
+fire_001.mov,fire,cal,trt,calculating,0.209,0.000,354,calculating | stretching arm | lunge | folding clothes | unboxing
+fire_001.mov,fire,cal,trt_int8,cheerleading,0.029,0.000,134,cheerleading | huddling | hurdling | ice skating | jogging
+fire_002.mov,fire,eval,onnx,lighting fire,0.275,0.275,1,lighting fire | breathing fire | spinning poi | card throwing | shining flashlight
+fire_002.mov,fire,eval,onnx_fp16,lighting fire,0.275,0.275,1,lighting fire | breathing fire | spinning poi | card throwing | shining flashlight
+fire_002.mov,fire,eval,trt,lighting fire,0.275,0.275,1,lighting fire | breathing fire | spinning poi | card throwing | shining flashlight
+fire_002.mov,fire,eval,trt_int8,celebrating,0.035,0.000,112,celebrating | high jump | hitting baseball | attending conference | dodgeball
+fire_003.mov,fire,cal,onnx,opening wine bottle,0.081,0.001,162,opening wine bottle | finger snapping | calculating | washing hands | beatboxing
+fire_003.mov,fire,cal,onnx_fp16,opening wine bottle,0.080,0.001,162,opening wine bottle | finger snapping | calculating | washing hands | beatboxing
+fire_003.mov,fire,cal,trt,opening wine bottle,0.080,0.001,162,opening wine bottle | finger snapping | calculating | washing hands | beatboxing
+fire_003.mov,fire,cal,trt_int8,playing ice hockey,0.029,0.000,139,playing ice hockey | hammer throw | playing squash or racquetball | pole vault | shaking hands
+fire_004.mov,fire,eval,onnx,contact juggling,0.130,0.085,2,contact juggling | lighting fire | robot dancing | building lego | dyeing hair
+fire_004.mov,fire,eval,onnx_fp16,contact juggling,0.131,0.085,2,contact juggling | lighting fire | robot dancing | building lego | dyeing hair
+fire_004.mov,fire,eval,trt,contact juggling,0.129,0.085,2,contact juggling | lighting fire | robot dancing | building lego | dyeing hair
+fire_004.mov,fire,eval,trt_int8,dodgeball,0.032,0.000,136,dodgeball | juggling balls | playing squash or racquetball | jogging | stretching arm
+fire_005.mov,fire,cal,onnx,lighting fire,0.420,0.420,1,lighting fire | shining flashlight | breathing fire | using remote controller (not gaming) | roasting marshmallows
+fire_005.mov,fire,cal,onnx_fp16,lighting fire,0.421,0.421,1,lighting fire | shining flashlight | breathing fire | using remote controller (not gaming) | roasting marshmallows
+fire_005.mov,fire,cal,trt,lighting fire,0.419,0.419,1,lighting fire | shining flashlight | breathing fire | using remote controller (not gaming) | roasting marshmallows
+fire_005.mov,fire,cal,trt_int8,beatboxing,0.024,0.000,127,beatboxing | shaking hands | running on treadmill | riding or walking with horse | pole vault
+fire_006.mov,fire,eval,onnx,playing recorder,0.676,0.009,9,playing recorder | tying knot (not on a tie) | shining flashlight | attending conference | sharpening pencil
+fire_006.mov,fire,eval,onnx_fp16,playing recorder,0.677,0.008,9,playing recorder | tying knot (not on a tie) | shining flashlight | attending conference | sharpening pencil
+fire_006.mov,fire,eval,trt,playing recorder,0.681,0.008,9,playing recorder | tying knot (not on a tie) | shining flashlight | attending conference | sharpening pencil
+fire_006.mov,fire,eval,trt_int8,skipping rope,0.040,0.000,138,skipping rope | shaking hands | getting a haircut | pole vault | answering questions
+fire_007.mov,fire,cal,onnx,playing recorder,0.391,0.000,180,playing recorder | playing clarinet | opening wine bottle | playing saxophone | calculating
+fire_007.mov,fire,cal,onnx_fp16,playing recorder,0.393,0.000,180,playing recorder | playing clarinet | opening wine bottle | playing saxophone | calculating
+fire_007.mov,fire,cal,trt,playing recorder,0.395,0.000,179,playing recorder | playing clarinet | opening wine bottle | playing saxophone | opening bottle (not wine)
+fire_007.mov,fire,cal,trt_int8,abseiling,0.035,0.000,455,abseiling | dancing ballet | dodgeball | doing laundry | fencing (sport)
+fire_008.mov,fire,eval,onnx,lighting fire,0.126,0.126,1,lighting fire | shining flashlight | attending conference | answering questions | juggling fire
+fire_008.mov,fire,eval,onnx_fp16,lighting fire,0.125,0.125,1,lighting fire | shining flashlight | attending conference | answering questions | juggling fire
+fire_008.mov,fire,eval,trt,lighting fire,0.125,0.125,1,lighting fire | shining flashlight | attending conference | answering questions | juggling fire
+fire_008.mov,fire,eval,trt_int8,zumba,0.031,0.000,195,zumba | cosplaying | dodgeball | feeding fish | high jump
+fire_009.mov,fire,cal,onnx,finger snapping,0.369,0.261,2,finger snapping | lighting fire | answering questions | tossing coin | breathing fire
+fire_009.mov,fire,cal,onnx_fp16,finger snapping,0.368,0.263,2,finger snapping | lighting fire | answering questions | tossing coin | breathing fire
+fire_009.mov,fire,cal,trt,finger snapping,0.362,0.267,2,finger snapping | lighting fire | answering questions | tossing coin | breathing fire
+fire_009.mov,fire,cal,trt_int8,pushing car,0.051,0.000,223,pushing car | hitting baseball | dancing ballet | playing paintball | playing squash or racquetball
+fire_010.mov,fire,eval,onnx,lighting fire,0.229,0.229,1,lighting fire | sharpening pencil | shining flashlight | roasting marshmallows | smoking pipe
+fire_010.mov,fire,eval,onnx_fp16,lighting fire,0.228,0.228,1,lighting fire | sharpening pencil | shining flashlight | roasting marshmallows | smoking pipe
+fire_010.mov,fire,eval,trt,lighting fire,0.226,0.226,1,lighting fire | sharpening pencil | shining flashlight | roasting marshmallows | smoking pipe
+fire_010.mov,fire,eval,trt_int8,pole vault,0.038,0.000,102,pole vault | throwing discus | cheerleading | hurdling | attending conference
+fire_011.mov,fire,cal,onnx,playing recorder,0.368,0.000,241,playing recorder | playing clarinet | opening wine bottle | opening bottle (not wine) | playing flute
+fire_011.mov,fire,cal,onnx_fp16,playing recorder,0.368,0.000,239,playing recorder | playing clarinet | opening wine bottle | opening bottle (not wine) | playing flute
+fire_011.mov,fire,cal,trt,playing recorder,0.375,0.000,238,playing recorder | playing clarinet | opening wine bottle | opening bottle (not wine) | playing flute
+fire_011.mov,fire,cal,trt_int8,playing squash or racquetball,0.033,0.000,153,playing squash or racquetball | pole vault | shaking hands | jogging | javelin throw
+fire_012.mov,fire,eval,onnx,finger snapping,0.237,0.000,475,finger snapping | cracking knuckles | playing recorder | beatboxing | robot dancing
+fire_012.mov,fire,eval,onnx_fp16,finger snapping,0.235,0.000,475,finger snapping | cracking knuckles | playing recorder | robot dancing | beatboxing
+fire_012.mov,fire,eval,trt,finger snapping,0.240,0.000,475,finger snapping | cracking knuckles | playing recorder | beatboxing | robot dancing
+fire_012.mov,fire,eval,trt_int8,celebrating,0.033,0.000,122,celebrating | playing kickball | pole vault | cheerleading | shaking hands
+fire_013.mov,fire,cal,onnx,answering questions,0.136,0.000,295,answering questions | attending conference | robot dancing | calculating | beatboxing
+fire_013.mov,fire,cal,onnx_fp16,answering questions,0.136,0.000,294,answering questions | attending conference | robot dancing | calculating | beatboxing
+fire_013.mov,fire,cal,trt,answering questions,0.136,0.000,295,answering questions | attending conference | robot dancing | calculating | beatboxing
+fire_013.mov,fire,cal,trt_int8,cheerleading,0.036,0.000,125,cheerleading | ice skating | shaking hands | dodgeball | dancing gangnam style
+fire_014.mov,fire,eval,onnx,playing recorder,0.123,0.008,17,playing recorder | answering questions | clapping | sharpening pencil | smoking pipe
+fire_014.mov,fire,eval,onnx_fp16,playing recorder,0.124,0.008,18,playing recorder | answering questions | clapping | sharpening pencil | smoking pipe
+fire_014.mov,fire,eval,trt,playing recorder,0.123,0.009,17,playing recorder | answering questions | clapping | sharpening pencil | smoking pipe
+fire_014.mov,fire,eval,trt_int8,jogging,0.042,0.000,95,jogging | throwing discus | tossing coin | shooting basketball | hurdling
+fire_015.mov,fire,cal,onnx,calculating,0.125,0.000,451,calculating | opening wine bottle | answering questions | robot dancing | recording music
+fire_015.mov,fire,cal,onnx_fp16,calculating,0.124,0.000,450,calculating | opening wine bottle | answering questions | robot dancing | recording music
+fire_015.mov,fire,cal,trt,calculating,0.125,0.000,451,calculating | opening wine bottle | answering questions | robot dancing | recording music
+fire_015.mov,fire,cal,trt_int8,zumba,0.066,0.000,408,zumba | mountain climber (exercise) | jogging | cleaning toilet | huddling
+fire_016.mov,fire,eval,onnx,playing recorder,0.279,0.000,289,playing recorder | beatboxing | tying necktie | sign language interpreting | answering questions
+fire_016.mov,fire,eval,onnx_fp16,playing recorder,0.281,0.000,287,playing recorder | beatboxing | tying necktie | sign language interpreting | answering questions
+fire_016.mov,fire,eval,trt,playing recorder,0.279,0.000,291,playing recorder | beatboxing | tying necktie | sign language interpreting | answering questions
+fire_016.mov,fire,eval,trt_int8,high jump,0.044,0.000,99,high jump | shaking hands | jogging | shooting basketball | answering questions
+fire_017.mov,fire,cal,onnx,cracking knuckles,0.212,0.001,77,cracking knuckles | tossing coin | finger snapping | sign language interpreting | answering questions
+fire_017.mov,fire,cal,onnx_fp16,cracking knuckles,0.211,0.001,77,cracking knuckles | tossing coin | finger snapping | answering questions | sign language interpreting
+fire_017.mov,fire,cal,trt,cracking knuckles,0.215,0.001,77,cracking knuckles | tossing coin | finger snapping | robot dancing | sign language interpreting
+fire_017.mov,fire,cal,trt_int8,shaking hands,0.044,0.000,103,shaking hands | jogging | high jump | gymnastics tumbling | giving or receiving award
+fire_018.mov,fire,eval,onnx,playing recorder,0.095,0.088,2,playing recorder | lighting fire | separating eggs | making balloon shapes | sharpening pencil
+fire_018.mov,fire,eval,onnx_fp16,playing recorder,0.095,0.089,2,playing recorder | lighting fire | separating eggs | making balloon shapes | sharpening pencil
+fire_018.mov,fire,eval,trt,playing recorder,0.095,0.090,2,playing recorder | lighting fire | separating eggs | making balloon shapes | sharpening pencil
+fire_018.mov,fire,eval,trt_int8,shaking hands,0.044,0.000,142,shaking hands | high jump | hammer throw | hurdling | throwing ball (not baseball or American football)
+fire_019.mov,fire,cal,onnx,playing recorder,0.150,0.018,11,playing recorder | making balloon shapes | tying necktie | clapping | beatboxing
+fire_019.mov,fire,cal,onnx_fp16,playing recorder,0.151,0.018,11,playing recorder | making balloon shapes | tying necktie | clapping | beatboxing
+fire_019.mov,fire,cal,trt,playing recorder,0.150,0.018,11,playing recorder | making balloon shapes | tying necktie | clapping | beatboxing
+fire_019.mov,fire,cal,trt_int8,jogging,0.070,0.000,92,jogging | testifying | tiptoeing | tossing coin | answering questions
+fire_020.mov,fire,eval,onnx,making balloon shapes,0.139,0.041,3,making balloon shapes | playing recorder | lighting fire | sharpening pencil | juggling fire
+fire_020.mov,fire,eval,onnx_fp16,making balloon shapes,0.139,0.041,3,making balloon shapes | playing recorder | lighting fire | sharpening pencil | juggling fire
+fire_020.mov,fire,eval,trt,making balloon shapes,0.141,0.041,3,making balloon shapes | playing recorder | lighting fire | sharpening pencil | juggling fire
+fire_020.mov,fire,eval,trt_int8,pirouetting,0.035,0.000,111,pirouetting | playing squash or racquetball | ice skating | hurdling | gospel singing in church
+fire_101.mov,fire,cal,onnx,tossing coin,0.075,0.000,424,tossing coin | juggling soccer ball | robot dancing | dribbling basketball | finger snapping
+fire_101.mov,fire,cal,onnx_fp16,tossing coin,0.074,0.000,424,tossing coin | juggling soccer ball | robot dancing | finger snapping | dribbling basketball
+fire_101.mov,fire,cal,trt,tossing coin,0.075,0.000,424,tossing coin | juggling soccer ball | robot dancing | finger snapping | dribbling basketball
+fire_101.mov,fire,cal,trt_int8,hammer throw,0.030,0.000,114,hammer throw | javelin throw | pole vault | jogging | huddling
+fire_102.mov,fire,cal,onnx,making balloon shapes,0.086,0.010,17,making balloon shapes | shining shoes | finger snapping | playing maracas | blowing glass
+fire_102.mov,fire,cal,onnx_fp16,making balloon shapes,0.086,0.010,17,making balloon shapes | shining shoes | finger snapping | playing maracas | blowing glass
+fire_102.mov,fire,cal,trt,making balloon shapes,0.088,0.010,17,making balloon shapes | shining shoes | finger snapping | playing maracas | blowing glass
+fire_102.mov,fire,cal,trt_int8,celebrating,0.048,0.000,76,celebrating | running on treadmill | shaking hands | huddling | skipping rope
+fire_103.mov,fire,cal,onnx,robot dancing,0.301,0.000,355,robot dancing | finger snapping | beatboxing | tossing coin | answering questions
+fire_103.mov,fire,cal,onnx_fp16,robot dancing,0.301,0.000,354,robot dancing | finger snapping | beatboxing | tossing coin | answering questions
+fire_103.mov,fire,cal,trt,robot dancing,0.299,0.000,356,robot dancing | finger snapping | beatboxing | tossing coin | answering questions
+fire_103.mov,fire,cal,trt_int8,jogging,0.029,0.000,146,jogging | throwing ball (not baseball or American football) | smoking | skipping rope | situp
+fire_104.mov,fire,cal,onnx,lighting fire,0.140,0.140,1,lighting fire | shining flashlight | smoking pipe | tossing coin | juggling fire
+fire_104.mov,fire,cal,onnx_fp16,lighting fire,0.139,0.139,1,lighting fire | shining flashlight | smoking pipe | tossing coin | juggling fire
+fire_104.mov,fire,cal,trt,lighting fire,0.138,0.138,1,lighting fire | shining flashlight | smoking pipe | tossing coin | juggling fire
+fire_104.mov,fire,cal,trt_int8,pole vault,0.036,0.000,127,pole vault | ice skating | celebrating | huddling | skipping rope
+fire_105.mov,fire,cal,onnx,attending conference,0.144,0.000,347,attending conference | answering questions | robot dancing | throwing ball (not baseball or American football) | dribbling basketball
+fire_105.mov,fire,cal,onnx_fp16,attending conference,0.144,0.000,347,attending conference | answering questions | robot dancing | throwing ball (not baseball or American football) | dribbling basketball
+fire_105.mov,fire,cal,trt,attending conference,0.141,0.000,347,attending conference | answering questions | robot dancing | throwing ball (not baseball or American football) | dribbling basketball
+fire_105.mov,fire,cal,trt_int8,shaking hands,0.034,0.000,282,shaking hands | huddling | javelin throw | jogging | jumping jacks
+fire_106.mov,fire,cal,onnx,cracking knuckles,0.056,0.001,117,cracking knuckles | drumming fingers | finger snapping | playing rubiks cube | sign language interpreting
+fire_106.mov,fire,cal,onnx_fp16,cracking knuckles,0.056,0.001,117,cracking knuckles | drumming fingers | finger snapping | playing rubiks cube | sign language interpreting
+fire_106.mov,fire,cal,trt,cracking knuckles,0.057,0.001,117,cracking knuckles | drumming fingers | finger snapping | playing rubiks cube | sign language interpreting
+fire_106.mov,fire,cal,trt_int8,huddling,0.033,0.000,77,huddling | playing squash or racquetball | playing violin | pole vault | hurdling
+fire_107.mov,fire,cal,onnx,sign language interpreting,0.266,0.019,9,sign language interpreting | finger snapping | contact juggling | smoking pipe | playing gong
+fire_107.mov,fire,cal,onnx_fp16,sign language interpreting,0.266,0.019,9,sign language interpreting | finger snapping | contact juggling | smoking pipe | playing gong
+fire_107.mov,fire,cal,trt,sign language interpreting,0.262,0.019,10,sign language interpreting | finger snapping | contact juggling | smoking pipe | playing gong
+fire_107.mov,fire,cal,trt_int8,jogging,0.058,0.000,79,jogging | huddling | tossing coin | attending conference | answering questions
+fire_108.mov,fire,cal,onnx,finger snapping,0.200,0.000,407,finger snapping | dribbling basketball | tossing coin | sign language interpreting | shaking hands
+fire_108.mov,fire,cal,onnx_fp16,finger snapping,0.199,0.000,409,finger snapping | dribbling basketball | tossing coin | sign language interpreting | shaking hands
+fire_108.mov,fire,cal,trt,finger snapping,0.200,0.000,407,finger snapping | dribbling basketball | tossing coin | sign language interpreting | shaking hands
+fire_108.mov,fire,cal,trt_int8,abseiling,0.019,0.000,177,abseiling | shopping | shooting goal (soccer) | shaking hands | running on treadmill
+fire_109.mov,fire,cal,onnx,attending conference,0.178,0.000,229,attending conference | answering questions | tossing coin | calculating | opening wine bottle
+fire_109.mov,fire,cal,onnx_fp16,attending conference,0.177,0.000,228,attending conference | answering questions | tossing coin | calculating | opening wine bottle
+fire_109.mov,fire,cal,trt,attending conference,0.179,0.000,227,attending conference | answering questions | tossing coin | calculating | opening wine bottle
+fire_109.mov,fire,cal,trt_int8,cheerleading,0.039,0.000,106,cheerleading | jogging | ice skating | pole vault | hurdling
+fire_110.mov,fire,cal,onnx,answering questions,0.073,0.005,36,answering questions | card stacking | attending conference | tossing coin | looking at phone
+fire_110.mov,fire,cal,onnx_fp16,answering questions,0.073,0.005,35,answering questions | card stacking | attending conference | tossing coin | looking at phone
+fire_110.mov,fire,cal,trt,answering questions,0.073,0.005,36,answering questions | card stacking | attending conference | tossing coin | looking at phone
+fire_110.mov,fire,cal,trt_int8,marching,0.026,0.000,127,marching | celebrating | skipping rope | gymnastics tumbling | shooting basketball
+fire_201.mov,fire,eval,onnx,washing hands,0.083,0.004,51,washing hands | building lego | playing rubiks cube | tying necktie | card stacking
+fire_201.mov,fire,eval,onnx_fp16,washing hands,0.083,0.004,50,washing hands | building lego | playing rubiks cube | tying necktie | card stacking
+fire_201.mov,fire,eval,trt,washing hands,0.082,0.004,50,washing hands | building lego | playing rubiks cube | tying necktie | card stacking
+fire_201.mov,fire,eval,trt_int8,throwing discus,0.040,0.000,73,throwing discus | hurdling | attending conference | juggling balls | skipping rope
+fire_202.mov,fire,eval,onnx,robot dancing,0.197,0.004,32,robot dancing | finger snapping | shaking hands | answering questions | attending conference
+fire_202.mov,fire,eval,onnx_fp16,robot dancing,0.197,0.004,32,robot dancing | finger snapping | shaking hands | answering questions | attending conference
+fire_202.mov,fire,eval,trt,robot dancing,0.197,0.004,32,robot dancing | finger snapping | shaking hands | answering questions | attending conference
+fire_202.mov,fire,eval,trt_int8,playing squash or racquetball,0.034,0.000,375,playing squash or racquetball | dancing ballet | dodgeball | high jump | huddling
+fire_203.mov,fire,eval,onnx,card throwing,0.193,0.000,176,card throwing | beatboxing | playing clarinet | opening wine bottle | card stacking
+fire_203.mov,fire,eval,onnx_fp16,card throwing,0.194,0.000,175,card throwing | beatboxing | playing clarinet | opening wine bottle | card stacking
+fire_203.mov,fire,eval,trt,card throwing,0.195,0.000,175,card throwing | beatboxing | playing clarinet | opening wine bottle | card stacking
+fire_203.mov,fire,eval,trt_int8,javelin throw,0.035,0.000,129,javelin throw | huddling | playing squash or racquetball | pole vault | high jump
+fire_204.mov,fire,eval,onnx,beatboxing,0.246,0.000,251,beatboxing | card throwing | cracking knuckles | finger snapping | tossing coin
+fire_204.mov,fire,eval,onnx_fp16,beatboxing,0.245,0.000,253,beatboxing | card throwing | cracking knuckles | finger snapping | tossing coin
+fire_204.mov,fire,eval,trt,beatboxing,0.247,0.000,250,beatboxing | card throwing | cracking knuckles | finger snapping | tossing coin
+fire_204.mov,fire,eval,trt_int8,huddling,0.065,0.000,142,huddling | answering questions | jogging | ice skating | playing squash or racquetball
+fire_205.mov,fire,eval,onnx,tossing coin,0.318,0.002,58,tossing coin | making tea | card throwing | sharpening pencil | shaking hands
+fire_205.mov,fire,eval,onnx_fp16,tossing coin,0.318,0.002,58,tossing coin | making tea | card throwing | sharpening pencil | shaking hands
+fire_205.mov,fire,eval,trt,tossing coin,0.327,0.002,57,tossing coin | making tea | card throwing | sharpening pencil | shaking hands
+fire_205.mov,fire,eval,trt_int8,throwing discus,0.044,0.000,131,throwing discus | singing | jogging | playing violin | pole vault
+fire_206.mov,fire,eval,onnx,making tea,0.074,0.001,186,making tea | shaking hands | catching or throwing frisbee | wood burning (art) | trimming or shaving beard
+fire_206.mov,fire,eval,onnx_fp16,making tea,0.074,0.001,185,making tea | shaking hands | catching or throwing frisbee | wood burning (art) | trimming or shaving beard
+fire_206.mov,fire,eval,trt,making tea,0.074,0.001,186,making tea | shaking hands | catching or throwing frisbee | wood burning (art) | trimming or shaving beard
+fire_206.mov,fire,eval,trt_int8,playing cricket,0.030,0.000,92,playing cricket | shaking hands | shooting basketball | high jump | pole vault
+fire_207.mov,fire,eval,onnx,lighting fire,0.420,0.420,1,lighting fire | shining flashlight | tossing coin | smoking pipe | playing rubiks cube
+fire_207.mov,fire,eval,onnx_fp16,lighting fire,0.419,0.419,1,lighting fire | shining flashlight | tossing coin | smoking pipe | playing rubiks cube
+fire_207.mov,fire,eval,trt,lighting fire,0.417,0.417,1,lighting fire | shining flashlight | tossing coin | smoking pipe | playing rubiks cube
+fire_207.mov,fire,eval,trt_int8,throwing ball (not baseball or American football),0.057,0.000,219,throwing ball (not baseball or American football) | playing squash or racquetball | doing aerobics | jogging | mountain climber (exercise)
+fire_208.mov,fire,eval,onnx,finger snapping,0.622,0.000,175,finger snapping | tossing coin | robot dancing | shaking hands | answering questions
+fire_208.mov,fire,eval,onnx_fp16,finger snapping,0.620,0.000,175,finger snapping | tossing coin | robot dancing | shaking hands | answering questions
+fire_208.mov,fire,eval,trt,finger snapping,0.627,0.000,174,finger snapping | tossing coin | robot dancing | shaking hands | answering questions
+fire_208.mov,fire,eval,trt_int8,shaking hands,0.031,0.000,213,shaking hands | throwing discus | pole vault | high jump | tossing coin
+fire_209.mov,fire,eval,onnx,sharpening pencil,0.157,0.002,71,sharpening pencil | opening wine bottle | attending conference | playing recorder | looking at phone
+fire_209.mov,fire,eval,onnx_fp16,sharpening pencil,0.156,0.002,68,sharpening pencil | opening wine bottle | attending conference | playing recorder | looking at phone
+fire_209.mov,fire,eval,trt,sharpening pencil,0.159,0.002,68,sharpening pencil | opening wine bottle | attending conference | playing recorder | looking at phone
+fire_209.mov,fire,eval,trt_int8,playing paintball,0.053,0.000,90,playing paintball | waiting in line | dancing ballet | tossing coin | dodgeball
+fire_210.mov,fire,eval,onnx,answering questions,0.243,0.002,76,answering questions | calculating | tossing coin | finger snapping | shaking hands
+fire_210.mov,fire,eval,onnx_fp16,answering questions,0.242,0.002,76,answering questions | calculating | tossing coin | finger snapping | shaking hands
+fire_210.mov,fire,eval,trt,answering questions,0.243,0.002,76,answering questions | calculating | tossing coin | finger snapping | shaking hands
+fire_210.mov,fire,eval,trt_int8,bull fighting,0.033,0.000,252,bull fighting | shaking hands | massaging neck | shopping | singing
+fire_211.mov,fire,eval,onnx,trimming or shaving beard,0.156,0.002,63,trimming or shaving beard | calculating | looking at phone | using inhaler | playing recorder
+fire_211.mov,fire,eval,onnx_fp16,trimming or shaving beard,0.156,0.002,63,trimming or shaving beard | calculating | looking at phone | using inhaler | playing recorder
+fire_211.mov,fire,eval,trt,trimming or shaving beard,0.156,0.001,63,trimming or shaving beard | calculating | looking at phone | using inhaler | playing recorder
+fire_211.mov,fire,eval,trt_int8,jogging,0.035,0.000,203,jogging | shooting basketball | singing | pole vault | playing violin
+fire_212.mov,fire,eval,onnx,beatboxing,0.365,0.000,383,beatboxing | robot dancing | finger snapping | juggling soccer ball | air drumming
+fire_212.mov,fire,eval,onnx_fp16,beatboxing,0.364,0.000,383,beatboxing | robot dancing | finger snapping | juggling soccer ball | air drumming
+fire_212.mov,fire,eval,trt,beatboxing,0.362,0.000,383,beatboxing | robot dancing | finger snapping | juggling soccer ball | air drumming
+fire_212.mov,fire,eval,trt_int8,card throwing,0.045,0.000,128,card throwing | getting a haircut | giving or receiving award | skipping rope | mountain climber (exercise)
+fire_213.mov,fire,eval,onnx,tossing coin,0.246,0.030,4,tossing coin | finger snapping | shining flashlight | lighting fire | card throwing
+fire_213.mov,fire,eval,onnx_fp16,tossing coin,0.245,0.030,4,tossing coin | finger snapping | shining flashlight | lighting fire | card throwing
+fire_213.mov,fire,eval,trt,tossing coin,0.244,0.030,4,tossing coin | finger snapping | shining flashlight | lighting fire | card throwing
+fire_213.mov,fire,eval,trt_int8,skipping rope,0.071,0.000,96,skipping rope | shaking hands | applauding | tossing coin | jogging
+fire_214.mov,fire,eval,onnx,lighting fire,0.512,0.512,1,lighting fire | blowing glass | breathing fire | smoking | tossing coin
+fire_214.mov,fire,eval,onnx_fp16,lighting fire,0.510,0.510,1,lighting fire | blowing glass | breathing fire | smoking | tossing coin
+fire_214.mov,fire,eval,trt,lighting fire,0.512,0.512,1,lighting fire | blowing glass | breathing fire | smoking | tossing coin
+fire_214.mov,fire,eval,trt_int8,playing squash or racquetball,0.035,0.000,128,playing squash or racquetball | singing | huddling | high jump | tossing coin
+fire_215.mov,fire,eval,onnx,lighting fire,0.213,0.213,1,lighting fire | shining flashlight | playing recorder | blowing glass | card throwing
+fire_215.mov,fire,eval,onnx_fp16,lighting fire,0.213,0.213,1,lighting fire | shining flashlight | playing recorder | blowing glass | card throwing
+fire_215.mov,fire,eval,trt,lighting fire,0.209,0.209,1,lighting fire | shining flashlight | playing recorder | blowing glass | card throwing
+fire_215.mov,fire,eval,trt_int8,gymnastics tumbling,0.042,0.000,114,gymnastics tumbling | jogging | running on treadmill | shaking hands | hurdling
+fire_216.mov,fire,eval,onnx,lighting fire,0.071,0.071,1,lighting fire | robot dancing | using remote controller (not gaming) | tossing coin | beatboxing
+fire_216.mov,fire,eval,onnx_fp16,lighting fire,0.071,0.071,1,lighting fire | robot dancing | using remote controller (not gaming) | tossing coin | beatboxing
+fire_216.mov,fire,eval,trt,lighting fire,0.073,0.073,1,lighting fire | robot dancing | tossing coin | using remote controller (not gaming) | beatboxing
+fire_216.mov,fire,eval,trt_int8,faceplanting,0.029,0.000,258,faceplanting | catching or throwing frisbee | celebrating | tossing coin | shot put
+fire_217.mov,fire,eval,onnx,beatboxing,0.619,0.000,190,beatboxing | finger snapping | robot dancing | answering questions | stretching arm
+fire_217.mov,fire,eval,onnx_fp16,beatboxing,0.618,0.000,190,beatboxing | finger snapping | robot dancing | answering questions | stretching arm
+fire_217.mov,fire,eval,trt,beatboxing,0.620,0.000,190,beatboxing | finger snapping | robot dancing | answering questions | stretching arm
+fire_217.mov,fire,eval,trt_int8,playing ice hockey,0.029,0.000,108,playing ice hockey | playing violin | playing squash or racquetball | pirouetting | shaking hands
+fire_218.mov,fire,eval,onnx,lighting fire,0.119,0.119,1,lighting fire | tossing coin | beatboxing | robot dancing | finger snapping
+fire_218.mov,fire,eval,onnx_fp16,lighting fire,0.119,0.119,1,lighting fire | tossing coin | beatboxing | robot dancing | finger snapping
+fire_218.mov,fire,eval,trt,lighting fire,0.119,0.119,1,lighting fire | tossing coin | beatboxing | robot dancing | finger snapping
+fire_218.mov,fire,eval,trt_int8,playing squash or racquetball,0.032,0.000,130,playing squash or racquetball | singing | shaking hands | running on treadmill | pole vault
+fire_219.mov,fire,eval,onnx,breathing fire,0.271,0.117,2,breathing fire | lighting fire | juggling soccer ball | blowing glass | wood burning (art)
+fire_219.mov,fire,eval,onnx_fp16,breathing fire,0.272,0.117,2,breathing fire | lighting fire | juggling soccer ball | blowing glass | wood burning (art)
+fire_219.mov,fire,eval,trt,breathing fire,0.270,0.120,2,breathing fire | lighting fire | juggling soccer ball | blowing glass | wood burning (art)
+fire_219.mov,fire,eval,trt_int8,dodgeball,0.032,0.000,138,dodgeball | singing | shooting basketball | shaking hands | running on treadmill
+fire_220.mov,fire,eval,onnx,tossing coin,0.808,0.002,18,tossing coin | finger snapping | answering questions | robot dancing | beatboxing
+fire_220.mov,fire,eval,onnx_fp16,tossing coin,0.808,0.002,18,tossing coin | finger snapping | answering questions | robot dancing | beatboxing
+fire_220.mov,fire,eval,trt,tossing coin,0.808,0.002,18,tossing coin | finger snapping | answering questions | robot dancing | beatboxing
+fire_220.mov,fire,eval,trt_int8,abseiling,0.029,0.000,271,abseiling | high jump | huddling | jogging | jumping jacks
+idle_001.mov,idle,cal,onnx,robot dancing,0.116,0.000,385,robot dancing | answering questions | country line dancing | front raises | sharpening knives
+idle_001.mov,idle,cal,onnx_fp16,robot dancing,0.116,0.000,384,robot dancing | answering questions | country line dancing | front raises | sharpening knives
+idle_001.mov,idle,cal,trt,robot dancing,0.115,0.000,384,robot dancing | answering questions | front raises | country line dancing | sharpening knives
+idle_001.mov,idle,cal,trt_int8,shaking hands,0.035,0.000,71,shaking hands | throwing discus | throwing ball (not baseball or American football) | jogging | cheerleading
+idle_002.mov,idle,eval,onnx,stretching arm,0.281,0.000,351,stretching arm | adjusting glasses | cracking neck | burping | waving hand
+idle_002.mov,idle,eval,onnx_fp16,stretching arm,0.280,0.000,353,stretching arm | adjusting glasses | cracking neck | burping | waving hand
+idle_002.mov,idle,eval,trt,stretching arm,0.288,0.000,353,stretching arm | adjusting glasses | cracking neck | burping | waving hand
+idle_002.mov,idle,eval,trt_int8,javelin throw,0.032,0.000,137,javelin throw | news anchoring | huddling | high jump | playing squash or racquetball
+idle_003.mov,idle,cal,onnx,card throwing,0.215,0.000,228,card throwing | robot dancing | card stacking | cutting watermelon | building lego
+idle_003.mov,idle,cal,onnx_fp16,card throwing,0.215,0.000,228,card throwing | robot dancing | card stacking | cutting watermelon | building lego
+idle_003.mov,idle,cal,trt,card throwing,0.214,0.000,228,card throwing | robot dancing | card stacking | cutting watermelon | building lego
+idle_003.mov,idle,cal,trt_int8,dancing ballet,0.052,0.000,219,dancing ballet | pushing car | playing squash or racquetball | juggling balls | jogging
+idle_004.mov,idle,eval,onnx,shaving head,0.276,0.000,366,shaving head | robot dancing | waving hand | fixing hair | playing darts
+idle_004.mov,idle,eval,onnx_fp16,shaving head,0.277,0.000,366,shaving head | robot dancing | waving hand | fixing hair | playing darts
+idle_004.mov,idle,eval,trt,shaving head,0.279,0.000,365,shaving head | waving hand | robot dancing | fixing hair | playing darts
+idle_004.mov,idle,eval,trt_int8,hurdling,0.032,0.000,126,hurdling | pole vault | playing violin | skipping rope | playing squash or racquetball
+idle_005.mov,idle,cal,onnx,robot dancing,0.607,0.000,429,robot dancing | krumping | country line dancing | finger snapping | cracking neck
+idle_005.mov,idle,cal,onnx_fp16,robot dancing,0.608,0.000,429,robot dancing | krumping | country line dancing | finger snapping | cracking neck
+idle_005.mov,idle,cal,trt,robot dancing,0.612,0.000,430,robot dancing | krumping | country line dancing | finger snapping | cracking neck
+idle_005.mov,idle,cal,trt_int8,zumba,0.032,0.000,158,zumba | playing squash or racquetball | playing ice hockey | playing bagpipes | pirouetting
+idle_006.mov,idle,eval,onnx,waving hand,0.768,0.000,325,waving hand | finger snapping | pumping fist | robot dancing | building cabinet
+idle_006.mov,idle,eval,onnx_fp16,waving hand,0.767,0.000,324,waving hand | finger snapping | pumping fist | robot dancing | building cabinet
+idle_006.mov,idle,eval,trt,waving hand,0.769,0.000,325,waving hand | finger snapping | pumping fist | robot dancing | building cabinet
+idle_006.mov,idle,eval,trt_int8,attending conference,0.052,0.000,88,attending conference | giving or receiving award | hammer throw | shaking hands | running on treadmill
+idle_007.mov,idle,cal,onnx,beatboxing,0.441,0.000,548,beatboxing | trimming or shaving beard | cracking neck | adjusting glasses | robot dancing
+idle_007.mov,idle,cal,onnx_fp16,beatboxing,0.444,0.000,548,beatboxing | trimming or shaving beard | cracking neck | adjusting glasses | robot dancing
+idle_007.mov,idle,cal,trt,beatboxing,0.445,0.000,548,beatboxing | trimming or shaving beard | cracking neck | adjusting glasses | robot dancing
+idle_007.mov,idle,cal,trt_int8,dodgeball,0.038,0.000,169,dodgeball | pole vault | mountain climber (exercise) | shaking hands | shooting basketball
+idle_008.mov,idle,eval,onnx,waving hand,0.327,0.000,210,waving hand | robot dancing | finger snapping | tossing coin | stretching arm
+idle_008.mov,idle,eval,onnx_fp16,waving hand,0.328,0.000,209,waving hand | robot dancing | finger snapping | tossing coin | stretching arm
+idle_008.mov,idle,eval,trt,waving hand,0.328,0.000,210,waving hand | robot dancing | finger snapping | tossing coin | stretching arm
+idle_008.mov,idle,eval,trt_int8,giving or receiving award,0.032,0.000,135,giving or receiving award | dodgeball | playing squash or racquetball | jogging | pole vault
+idle_009.mov,idle,cal,onnx,robot dancing,0.297,0.000,503,robot dancing | beatboxing | country line dancing | krumping | recording music
+idle_009.mov,idle,cal,onnx_fp16,robot dancing,0.296,0.000,503,robot dancing | beatboxing | country line dancing | krumping | recording music
+idle_009.mov,idle,cal,trt,robot dancing,0.292,0.000,504,robot dancing | beatboxing | country line dancing | krumping | recording music
+idle_009.mov,idle,cal,trt_int8,shaking hands,0.029,0.000,74,shaking hands | passing american football (not in game) | hammer throw | singing | skipping rope
+idle_010.mov,idle,eval,onnx,beatboxing,0.339,0.000,415,beatboxing | robot dancing | headbutting | cracking neck | headbanging
+idle_010.mov,idle,eval,onnx_fp16,beatboxing,0.339,0.000,415,beatboxing | robot dancing | headbutting | cracking neck | headbanging
+idle_010.mov,idle,eval,trt,beatboxing,0.339,0.000,415,beatboxing | robot dancing | headbutting | cracking neck | headbanging
+idle_010.mov,idle,eval,trt_int8,kicking soccer ball,0.027,0.000,408,kicking soccer ball | long jump | blowing nose | huddling | making balloon shapes
+idle_101.mov,idle,cal,onnx,shaking head,0.163,0.000,345,shaking head | eating doughnuts | beatboxing | headbanging | trimming or shaving beard
+idle_101.mov,idle,cal,onnx_fp16,shaking head,0.164,0.000,345,shaking head | eating doughnuts | beatboxing | headbanging | trimming or shaving beard
+idle_101.mov,idle,cal,trt,shaking head,0.161,0.000,345,shaking head | eating doughnuts | beatboxing | headbanging | trimming or shaving beard
+idle_101.mov,idle,cal,trt_int8,huddling,0.035,0.000,143,huddling | pole vault | playing squash or racquetball | attending conference | gymnastics tumbling
+idle_102.mov,idle,cal,onnx,answering questions,0.115,0.000,362,answering questions | tossing coin | sign language interpreting | air drumming | beatboxing
+idle_102.mov,idle,cal,onnx_fp16,answering questions,0.115,0.000,364,answering questions | tossing coin | sign language interpreting | air drumming | beatboxing
+idle_102.mov,idle,cal,trt,answering questions,0.113,0.000,361,answering questions | tossing coin | sign language interpreting | air drumming | beatboxing
+idle_102.mov,idle,cal,trt_int8,huddling,0.030,0.000,168,huddling | running on treadmill | shaking hands | singing | marching
+idle_103.mov,idle,cal,onnx,robot dancing,0.135,0.000,362,robot dancing | attending conference | answering questions | tossing coin | shaking hands
+idle_103.mov,idle,cal,onnx_fp16,robot dancing,0.135,0.000,362,robot dancing | attending conference | answering questions | tossing coin | shaking hands
+idle_103.mov,idle,cal,trt,robot dancing,0.136,0.000,362,robot dancing | attending conference | answering questions | tossing coin | shaking hands
+idle_103.mov,idle,cal,trt_int8,pole vault,0.037,0.000,167,pole vault | jogging | shaking hands | singing | ice skating
+idle_104.mov,idle,cal,onnx,waving hand,0.592,0.000,218,waving hand | sign language interpreting | clapping | robot dancing | dancing macarena
+idle_104.mov,idle,cal,onnx_fp16,waving hand,0.592,0.000,218,waving hand | sign language interpreting | clapping | robot dancing | dancing macarena
+idle_104.mov,idle,cal,trt,waving hand,0.595,0.000,218,waving hand | sign language interpreting | clapping | robot dancing | dancing macarena
+idle_104.mov,idle,cal,trt_int8,pole vault,0.040,0.000,166,pole vault | smoking | tossing coin | shaking hands | bull fighting
+idle_105.mov,idle,cal,onnx,looking at phone,0.313,0.000,141,looking at phone | calculating | opening wine bottle | using a power drill | using remote controller (not gaming)
+idle_105.mov,idle,cal,onnx_fp16,looking at phone,0.314,0.000,141,looking at phone | calculating | opening wine bottle | using a power drill | using remote controller (not gaming)
+idle_105.mov,idle,cal,trt,looking at phone,0.314,0.000,141,looking at phone | calculating | opening wine bottle | using a power drill | using remote controller (not gaming)
+idle_105.mov,idle,cal,trt_int8,pole vault,0.034,0.000,117,pole vault | dodgeball | ice skating | huddling | singing
+idle_106.mov,idle,cal,onnx,tossing coin,0.326,0.000,220,tossing coin | front raises | answering questions | sign language interpreting | stretching arm
+idle_106.mov,idle,cal,onnx_fp16,tossing coin,0.327,0.000,220,tossing coin | front raises | answering questions | sign language interpreting | stretching arm
+idle_106.mov,idle,cal,trt,tossing coin,0.325,0.000,221,tossing coin | front raises | answering questions | sign language interpreting | stretching arm
+idle_106.mov,idle,cal,trt_int8,skipping rope,0.054,0.000,117,skipping rope | getting a haircut | hurdling | answering questions | jogging
+idle_107.mov,idle,cal,onnx,answering questions,0.164,0.000,492,answering questions | attending conference | robot dancing | beatboxing | shaking hands
+idle_107.mov,idle,cal,onnx_fp16,answering questions,0.161,0.000,492,answering questions | attending conference | robot dancing | beatboxing | shaking hands
+idle_107.mov,idle,cal,trt,answering questions,0.163,0.000,492,answering questions | attending conference | robot dancing | beatboxing | shaking hands
+idle_107.mov,idle,cal,trt_int8,high jump,0.042,0.000,167,high jump | huddling | shaking hands | presenting weather forecast | ice skating
+idle_108.mov,idle,cal,onnx,waving hand,0.314,0.000,188,waving hand | sign language interpreting | playing darts | answering questions | playing hand clapping games
+idle_108.mov,idle,cal,onnx_fp16,waving hand,0.314,0.000,188,waving hand | sign language interpreting | playing darts | answering questions | playing hand clapping games
+idle_108.mov,idle,cal,trt,waving hand,0.318,0.000,188,waving hand | sign language interpreting | playing darts | answering questions | playing hand clapping games
+idle_108.mov,idle,cal,trt_int8,climbing a rope,0.033,0.000,152,climbing a rope | running on treadmill | shaking hands | jogging | skipping rope
+idle_109.mov,idle,cal,onnx,looking at phone,0.327,0.000,161,looking at phone | using inhaler | answering questions | sharpening pencil | playing recorder
+idle_109.mov,idle,cal,onnx_fp16,looking at phone,0.326,0.000,161,looking at phone | using inhaler | answering questions | sharpening pencil | playing recorder
+idle_109.mov,idle,cal,trt,looking at phone,0.328,0.000,160,looking at phone | using inhaler | answering questions | sharpening pencil | playing recorder
+idle_109.mov,idle,cal,trt_int8,jogging,0.039,0.000,120,jogging | attending conference | tossing coin | huddling | throwing discus
+idle_110.mov,idle,cal,onnx,cracking neck,0.156,0.000,393,cracking neck | hugging (not baby) | punching person (boxing) | headbutting | trimming or shaving beard
+idle_110.mov,idle,cal,onnx_fp16,cracking neck,0.154,0.000,393,cracking neck | hugging (not baby) | punching person (boxing) | trimming or shaving beard | headbutting
+idle_110.mov,idle,cal,trt,cracking neck,0.157,0.000,394,cracking neck | hugging (not baby) | punching person (boxing) | headbutting | trimming or shaving beard
+idle_110.mov,idle,cal,trt_int8,cheerleading,0.034,0.000,105,cheerleading | pole vault | skipping rope | juggling balls | jogging
+idle_201.mov,idle,eval,onnx,burping,0.115,0.001,115,burping | lunge | stretching arm | stretching leg | robot dancing
+idle_201.mov,idle,eval,onnx_fp16,burping,0.116,0.001,115,burping | lunge | stretching arm | stretching leg | robot dancing
+idle_201.mov,idle,eval,trt,burping,0.116,0.001,115,burping | lunge | stretching arm | stretching leg | robot dancing
+idle_201.mov,idle,eval,trt_int8,dancing ballet,0.037,0.000,99,dancing ballet | pole vault | playing violin | playing ice hockey | pirouetting
+idle_202.mov,idle,eval,onnx,beatboxing,0.129,0.000,280,beatboxing | robot dancing | trimming or shaving beard | eating doughnuts | eating watermelon
+idle_202.mov,idle,eval,onnx_fp16,beatboxing,0.128,0.000,281,beatboxing | robot dancing | trimming or shaving beard | eating doughnuts | eating watermelon
+idle_202.mov,idle,eval,trt,beatboxing,0.129,0.000,280,beatboxing | robot dancing | trimming or shaving beard | eating doughnuts | eating watermelon
+idle_202.mov,idle,eval,trt_int8,pole vault,0.039,0.000,104,pole vault | dancing gangnam style | shaking hands | getting a haircut | answering questions
+idle_203.mov,idle,eval,onnx,using a power drill,0.717,0.000,129,using a power drill | wood burning (art) | building cabinet | calculating | sharpening pencil
+idle_203.mov,idle,eval,onnx_fp16,using a power drill,0.716,0.000,128,using a power drill | wood burning (art) | building cabinet | calculating | sharpening pencil
+idle_203.mov,idle,eval,trt,using a power drill,0.722,0.000,129,using a power drill | wood burning (art) | building cabinet | calculating | sharpening pencil
+idle_203.mov,idle,eval,trt_int8,high jump,0.033,0.000,157,high jump | shooting basketball | singing | skipping rope | shaking hands
+idle_204.mov,idle,eval,onnx,building cabinet,0.150,0.001,157,building cabinet | answering questions | playing trombone | attending conference | beatboxing
+idle_204.mov,idle,eval,onnx_fp16,building cabinet,0.150,0.001,156,building cabinet | answering questions | playing trombone | attending conference | beatboxing
+idle_204.mov,idle,eval,trt,building cabinet,0.151,0.001,158,building cabinet | answering questions | playing trombone | attending conference | beatboxing
+idle_204.mov,idle,eval,trt_int8,hammer throw,0.043,0.000,102,hammer throw | jogging | running on treadmill | shaking hands | hurdling
+idle_205.mov,idle,eval,onnx,tossing coin,0.531,0.000,253,tossing coin | robot dancing | beatboxing | stretching arm | answering questions
+idle_205.mov,idle,eval,onnx_fp16,tossing coin,0.530,0.000,251,tossing coin | robot dancing | beatboxing | stretching arm | answering questions
+idle_205.mov,idle,eval,trt,tossing coin,0.531,0.000,253,tossing coin | robot dancing | beatboxing | stretching arm | answering questions
+idle_205.mov,idle,eval,trt_int8,hurdling,0.034,0.000,81,hurdling | shaking hands | hitting baseball | high jump | cheerleading
+idle_206.mov,idle,eval,onnx,stretching arm,0.138,0.003,66,stretching arm | tossing coin | answering questions | packing | cooking scallops
+idle_206.mov,idle,eval,onnx_fp16,stretching arm,0.138,0.003,67,stretching arm | tossing coin | answering questions | packing | cooking scallops
+idle_206.mov,idle,eval,trt,stretching arm,0.137,0.003,67,stretching arm | tossing coin | answering questions | packing | cooking scallops
+idle_206.mov,idle,eval,trt_int8,ice skating,0.028,0.000,114,ice skating | shooting basketball | pushing car | pole vault | playing violin
+idle_207.mov,idle,eval,onnx,opening wine bottle,0.685,0.000,345,opening wine bottle | dyeing hair | contact juggling | opening bottle (not wine) | sign language interpreting
+idle_207.mov,idle,eval,onnx_fp16,opening wine bottle,0.685,0.000,345,opening wine bottle | dyeing hair | contact juggling | opening bottle (not wine) | sign language interpreting
+idle_207.mov,idle,eval,trt,opening wine bottle,0.683,0.000,345,opening wine bottle | dyeing hair | contact juggling | opening bottle (not wine) | sign language interpreting
+idle_207.mov,idle,eval,trt_int8,faceplanting,0.030,0.000,98,faceplanting | playing squash or racquetball | tiptoeing | shaking hands | dodgeball
+idle_208.mov,idle,eval,onnx,dyeing hair,0.084,0.000,496,dyeing hair | beatboxing | robot dancing | brushing teeth | trimming or shaving beard
+idle_208.mov,idle,eval,onnx_fp16,dyeing hair,0.083,0.000,496,dyeing hair | beatboxing | robot dancing | trimming or shaving beard | brushing teeth
+idle_208.mov,idle,eval,trt,dyeing hair,0.083,0.000,496,dyeing hair | beatboxing | robot dancing | trimming or shaving beard | brushing teeth
+idle_208.mov,idle,eval,trt_int8,tiptoeing,0.033,0.000,116,tiptoeing | shooting basketball | shaking hands | running on treadmill | pole vault
+idle_209.mov,idle,eval,onnx,beatboxing,0.148,0.000,403,beatboxing | cracking neck | juggling soccer ball | passing soccer ball | robot dancing
+idle_209.mov,idle,eval,onnx_fp16,beatboxing,0.147,0.000,403,beatboxing | cracking neck | juggling soccer ball | passing soccer ball | robot dancing
+idle_209.mov,idle,eval,trt,beatboxing,0.147,0.000,404,beatboxing | cracking neck | juggling soccer ball | passing soccer ball | robot dancing
+idle_209.mov,idle,eval,trt_int8,shooting basketball,0.026,0.000,130,shooting basketball | ice skating | tossing coin | playing squash or racquetball | tiptoeing
+idle_210.mov,idle,eval,onnx,shaking hands,0.072,0.000,268,shaking hands | stretching arm | calculating | making tea | building cabinet
+idle_210.mov,idle,eval,onnx_fp16,shaking hands,0.072,0.000,268,shaking hands | stretching arm | calculating | making tea | building cabinet
+idle_210.mov,idle,eval,trt,shaking hands,0.072,0.000,267,shaking hands | stretching arm | calculating | making tea | building cabinet
+idle_210.mov,idle,eval,trt_int8,shaking hands,0.037,0.000,134,shaking hands | jogging | skipping rope | playing squash or racquetball | throwing discus
