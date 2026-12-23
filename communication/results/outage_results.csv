@@ -1,0 +1,7 @@
+run,outage_planned_s,offline_s,generated,stored,duplicate,rejected,store_error,dropped_edge,lost,consistent,resent,remaining,disconnects,rtt_med_ms,rtt_max_ms,e2e_med_ms,e2e_max_ms,drained
+D10,10.0,31.8,7,7,0,0,0,0,0,OK,0,0,1,185.8,354.6,302.1,6279.8,True
+D10b,10.0,15.5,7,7,0,0,0,0,0,OK,0,0,1,229.0,1228.6,273.3,8641.3,True
+D60,60.0,62.1,8,8,0,0,0,0,0,OK,0,0,1,513.9,688.2,580.5,38686.0,True
+D300,300.0,303.9,16,15,0,0,0,1,1,OK,10,0,1,31856.5,31988.1,83296.9,293465.4,True
+D600,600.0,607.2,26,14,0,0,0,12,12,OK,9,0,1,26944.5,27020.0,77601.8,272699.9,True
+D300p,300.0,333.5,16,15,0,0,0,1,1,OK,0,0,1,208.1,735.4,69155.4,279395.0,True
